@@ -806,6 +806,11 @@ a {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-xs);
   padding: 20px;
+  min-width: 0;
+}
+
+.dash-grid > * {
+  min-width: 0;
 }
 
 .card-head {
@@ -1832,4 +1837,15 @@ tbody tr:hover td {
   #sync-state-text { display: none; }
   #sync-chip { padding: 7px; }
   .register-chip span { max-width: 86px; overflow: hidden; text-overflow: ellipsis; }
+
+  .card { padding: 14px; border-radius: var(--radius-md); }
+  .card-head { flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .dash-hero { padding: 16px; }
+  .dash-hero h3 { font-size: 16.5px; }
+  .kpi-grid { gap: 10px; }
+  .kpi-card { padding: 14px; }
+  .kpi-value { font-size: 20px; }
+  .activity-item { padding: 9px 10px; gap: 9px; }
+  .activity-item > strong.mono { font-size: 12.5px; white-space: nowrap; flex-shrink: 0; }
+  th, td { padding: 9px 10px; font-size: 12px; }
 }
