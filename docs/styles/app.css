@@ -1833,16 +1833,20 @@ tbody tr:hover td {
 
 @media (max-width: 600px) {
   .topbar { padding: 8px 12px; gap: 8px; }
-  .topbar-left { gap: 8px; flex: 1; min-width: 0; }
+  .topbar-left { gap: 8px; flex: 1; min-width: 0; overflow: hidden; }
+  .topbar-title { min-width: 0; overflow: hidden; }
+  .topbar-title h2 { font-size: 14.5px; }
   .topbar-title p { display: none; }
   .topbar-right { gap: 6px; flex-shrink: 0; }
   .user-meta { display: none; }
   .user-btn { padding: 3px; }
   .icon-btn { width: 32px; height: 32px; border-radius: 9px; }
-  .status-chip { padding: 5px 9px; font-size: 11px; gap: 5px; }
+  .status-chip { padding: 5px 8px; font-size: 11px; gap: 5px; }
   #sync-state-text { display: none; }
   #sync-chip { padding: 7px; }
-  .register-chip span { max-width: 86px; overflow: hidden; text-overflow: ellipsis; }
+  .register-chip span { max-width: 78px; overflow: hidden; text-overflow: ellipsis; }
+  .dash-bar-val { display: none; }
+  .dash-bars { gap: 6px; }
 
   .card { padding: 14px; border-radius: var(--radius-md); }
   .card-head { flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
