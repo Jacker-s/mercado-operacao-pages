@@ -1,4 +1,4 @@
-const CACHE='erp-one-pwa-v2';
+const CACHE='erp-one-pwa-v3';
 const SCOPE=new URL('./',self.registration.scope);
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'].map(path=>new URL(path,SCOPE).href);
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()))});
